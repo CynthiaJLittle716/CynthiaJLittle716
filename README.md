@@ -1,16 +1,17 @@
-## Hi there 👋
+# Greetings, I'm CynthiaJLittle716 🧪
 
-<!--
-**CynthiaJLittle716/CynthiaJLittle716** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer who loves traveling
 
-Here are some ideas to get you started:
+### Things I build with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C++ & Python
+- TypeScript & Next.js
+- Java & Kotlin
+- Swift & iOS
+- Python
+- C++
+
+### Things I'm into
+
+- clean code
+- self-hosting
